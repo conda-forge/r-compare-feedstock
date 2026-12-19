@@ -3,7 +3,7 @@
 
 package:
   name: r-compare
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fcfd7e1e88ce6f567600e3dc9d7a7a1f781e44a42410e45ffaad2c3092ae3f4d
 
 build:
-  number: 6
+  number: 7
   noarch: generic
   rpaths:
     - lib/R/lib/
